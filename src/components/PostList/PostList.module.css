@@ -1,0 +1,67 @@
+.grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #1d1d1f;
+  text-transform: capitalize;
+}
+
+.body {
+  margin: 0;
+  flex: 1;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #6e6e73;
+}
+
+.delete {
+  align-self: flex-start;
+  background: transparent;
+  color: #d70015;
+  border: 1px solid #d70015;
+  padding: 6px 16px;
+  border-radius: 980px;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.delete:hover {
+  background: #d70015;
+  color: #ffffff;
+}
+
+.empty {
+  padding: 60px 0;
+  text-align: center;
+  font-size: 16px;
+  color: #6e6e73;
+}
